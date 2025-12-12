@@ -1,0 +1,112 @@
+/* Reset وتنسيق أساسي */
+body {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #EBF2FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+/* البطاقة */
+.card {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 400px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* الصورة */
+.avatar {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+
+.avatar img{
+    display: block; /* إزالة المسافة البيضاء السفلية التي تظهر أحياناً تحت الصور */
+    width: 100%; /* **تأخذ عرض الحاوية بالكامل** */
+    height: 160px; /* ارتفاع ثابت للرسم التوضيحي */
+    object-fit: cover; /* **مهم:** للحفاظ على نسبة أبعاد الصورة وتغطية المساحة دون تشويه */
+    /* **النقطة الأهم: تطبيق الزوايا المستديرة على الزوايا العلوية فقط** */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+h1 {
+    color: #1F2F56;
+    margin: 20px 0 10px 0;
+    font-size: 24px;
+}
+p{
+    color: #7C8798;
+    font-size: 16px;
+    margin: 0 0 20px 0;
+}
+h2 {
+    color: #1F2F56;
+    margin: 10px 0;
+    font-size: 20px;
+}
+.change {
+    color: #3829E0;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 90px;
+}
+.div{
+    background-color: #dee2fa;
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+button{
+    border-radius: 15px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 100px;
+    padding-right: 100px;
+    color: #EBF2FF;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #3829E0;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    margin-top: 20px;
+}
+
+.text-button {
+    /* 1. إعادة تعيين معظم الخصائص الافتراضية للزر */
+    all: unset;
+    
+    /* 2. إعادة تعيين المؤشر ليصبح يد (مهم جداً للإشارة إلى أنه قابل للنقر) */
+    cursor: pointer;
+    
+    /* 3. تطبيق خصائص الخط التي تريدها (مثال: لون أزرق وحجم خط) */
+    color: #7C8798; /* لون أزرق شبيه بالروابط */
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center; /* لتوسيط النص داخله */
+    
+    /* 4. إزالة الإطار الذي يظهر عند التركيز (Focus) */
+    outline: none; 
+    
+    /* 5. (اختياري) للحفاظ على إمكانية الوصول: أعد تعيين تأثير بصري عند التركيز */
+    /* يمكنك إضافة تسطير أو تغيير لون الخط عند التركيز */
+    text-decoration: none; /* إزالة التسطير الأساسي */
+    margin-top: 20px;
+}
